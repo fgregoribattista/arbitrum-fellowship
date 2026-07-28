@@ -1,0 +1,11 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["dependencies"]
+
+[dependencies]
+forge-std = "1.9.6"
+
+[rpc_endpoints]
+arbitrum-local    = "http://localhost:8547"
+arbitrum-sepolia  = "https://sepolia-rollup.arbitrum.io/rpc"
