@@ -25,3 +25,7 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+
+#exclude brust in nitro chain monitor
+**/workload/broadcast/**
